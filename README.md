@@ -49,14 +49,15 @@ least 5 messages from your own code, and check that `data/log.jsonl` grows with 
 
 ```sh
 npm run save -- --with notes.md
-# No long notes? Use the sample story
-npm run save -- --with samples/a-christmas-carol.txt
+# No long notes? Use both sample stories
+npm run save -- --with samples/a-christmas-carol.txt samples/the-cricket-on-the-hearth.txt
 ```
 
 0GM-2.0 writes memory when one multi-turn call passes 65,536 tokens. `npm run save` builds that one call from
 `data/log.jsonl` plus your files, split into parts of about 4,000 tokens. It shows the estimated tokens and cost and asks
-before it sends. It never sends under 66,000 estimated tokens, and tells you how many more you need. The sample alone
-is short, so it offers to add `samples/the-cricket-on-the-hearth.txt` too. The samples are optional: your own notes make
+before it sends. It never sends under 66,000 estimated tokens, and tells you how many more you need. One sample
+alone (about 40,000 tokens) is too short, so use both; if a save is still short, it offers to add
+`samples/the-cricket-on-the-hearth.txt`. The samples are optional: your own notes make
 a better memory. Each save is recorded in `data/saves.jsonl`.
 
 ### IV. The Whispering Gallery
