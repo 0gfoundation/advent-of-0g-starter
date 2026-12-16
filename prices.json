@@ -1,0 +1,14 @@
+{
+  "note": "US dollars per 1M tokens, used only by npm run save to estimate the cost of a save. Prices change: update them from https://pc.0g.ai/models/0gm-2.0 before you trust the estimate.",
+  "source": "https://pc.0g.ai/models/0gm-2.0",
+  "checked": "2026-12-16",
+  "inputPer1M": 0.048,
+  "outputPer1M": 0.288,
+  "memoryWritePer1M": 1.2,
+  "listPrices": {
+    "note": "The model page showed a limited time 60% off offer on 2026-12-16. These are the prices before the offer.",
+    "inputPer1M": 0.12,
+    "outputPer1M": 0.72,
+    "memoryWritePer1M": 3
+  }
+}
