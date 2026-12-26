@@ -3,3 +3,4 @@
   "systemPrompt": "You are a friendly agent with long term memory.",
   "sourceId": "advent-of-0g"
 }
+npm run chat
